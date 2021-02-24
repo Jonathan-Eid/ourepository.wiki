@@ -1,1 +1,0 @@
-The Schema Mapper Files can be found at www/src/
