@@ -1,6 +1,6 @@
 ```
 sudo apt update
-sudo apt install php-sql
+sudo apt install php-mysql
 sudo apt install mysql-server
 sudo service mysql start
 sudo mysql_secure_installation
